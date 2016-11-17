@@ -24,9 +24,13 @@ A. We have a number of standalone [script examples](https://github.com/a10networ
 
 A. Depends on your preference, some common examples include [using curl](https://github.com/a10networks/tps-scripts/blob/master/axapi_curl_example.txt), [Node.js](https://github.com/a10networks/tps-scripts/blob/master/axapi_example.js), and [Python](https://github.com/a10networks/tps-scripts/blob/master/axapi_example.py).
 
-**Q. How about examples in other languages, such as GO or PowerShell?**
+**Q. Those examples are great, but how about examples in other languages, such as GO, PowerShell, and ____?**
 
 A. If there is something you'd like to see but not there, please submit an [issue](https://github.com/a10networks/tps-scripts/issues),
+
+**Q. How can I help?**
+
+A. We are glad you asked, 
 
 **Q. How can I integrate TPS using AXAPIv3 with my project?**
 
