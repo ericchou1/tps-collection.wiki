@@ -40,6 +40,35 @@ A. We are glad you asked, we are happy to take your Pull Request.
 
 A. You can take a look at our [FastNetMon](https://github.com/pavel-odintsov/fastnetmon/tree/master/src/a10_plugin) integration. 
 
+**Q. How can I find out the endpoints and body of the API calls I want to make?**
+
+A. If you have an A10 device and the configuration you want, the quickest way is to do a 'show json-config' with optional parameters at the end. 
+
+    TH4435-1#show json-config system
+
+    a10-url:/axapi/v3/system
+    {
+      "system": {
+        "anomaly-log":1,
+        "attack":1,
+        "attack-log":1,
+        "ddos-attack":1,
+        "ddos-log":1,
+      }
+    }
+    TH4435-1#
+
+If you do not have an A10 device, we are happy to help you out. Please contact your accounts team or A10 support. 
+
+**Q. What if I require really deep integration using AXAPIv3 and calling support and/or A10 is not a good solution?**
+
+A. Well, we want to say thank you first, and please contact us for the first time and we will provide you with our schema file that makes up the AXAPI calls (version 3 only). 
+
+
+
+
+
+
 
 
 
