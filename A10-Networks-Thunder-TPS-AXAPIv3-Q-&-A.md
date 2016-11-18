@@ -16,6 +16,10 @@ A. Do a 'show version' and look for the line showing AXAPI verison.
           aXAPI version: 3.0
     TH4435-1#
 
+    TH3030-2#sh ver | i aXAPI
+          aXAPI version: 2.1
+    TH3030-2#
+
 **Q. Where can I find examples of using AXAPIv3 with Thunder TPS?**
 
 A. We have a number of standalone [script examples](https://github.com/a10networks/tps-scripts) and [collections](https://github.com/a10networks/tps-collection) that includes supplementary files. 
