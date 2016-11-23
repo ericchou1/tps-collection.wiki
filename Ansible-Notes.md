@@ -10,6 +10,7 @@
 6. Use full sentences.  
 7. Only import modules that are used
 8. Use if __name__ == "__main__" common practice for calling main() function. 
+9. Can delete anything with "foo: []" in options since that is the default. 
 
 
 
