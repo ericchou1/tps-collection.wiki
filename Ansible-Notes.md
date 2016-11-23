@@ -1,3 +1,15 @@
 ### Notes from PR https://github.com/ansible/ansible-modules-extras/pull/3239
 
-1. 
+#### Sub change suggestion https://github.com/ansible/ansible-modules-extras/pull/3239/files/2bf2872fc6a3a79de1735b74edc116b59a3b3802
+1. Use "extends_documentation_fragment: a10" between Author and options per https://github.com/ansible/ansible/pull/18163
+2. Because we extended common documentation options, we can removed Host, Username, Password, Write Config in options. 
+3. Add RETURN section, use # if no return object. 
+3. Use Full sentences in documentation
+4. When mentioned IP, specify IPv4 or IPv6. 
+5. Capitalize SLB, IPv4/IPv6, etc.  
+6. Use full sentences.  
+7. Only import modules that are used
+8. Use if __name__ == "__main__" common practice for calling main() function. 
+
+
+
