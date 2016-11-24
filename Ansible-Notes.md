@@ -2,6 +2,9 @@
 1. Line 121 onward for new developing_modules.html would look like [11/24/2016].
 2. Line 281 for general code style, can add commends or ask questions in there [11/24/2016].
 
+### Use Branch for development
+Example: git checkout devel ; git checkout -b a10_server_axapi3 ; $EDITOR network/a10/a10_server.py ; git commit ; git push origin a10_server_axapi3
+
 ### Notes from PR https://github.com/ansible/ansible-modules-extras/pull/3239
 
 #### Sub change suggestion https://github.com/ansible/ansible-modules-extras/pull/3239/files/2bf2872fc6a3a79de1735b74edc116b59a3b3802
