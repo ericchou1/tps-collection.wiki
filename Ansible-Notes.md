@@ -1,3 +1,7 @@
+### Developer Module https://public.etherpad-mozilla.org/p/ansible-testing-working-group
+1. Line 121 onward for new developing_modules.html would look like [11/24/2016].
+2. Line 281 for general code style, can add commends or ask questions in there [11/24/2016].
+
 ### Notes from PR https://github.com/ansible/ansible-modules-extras/pull/3239
 
 #### Sub change suggestion https://github.com/ansible/ansible-modules-extras/pull/3239/files/2bf2872fc6a3a79de1735b74edc116b59a3b3802
@@ -12,5 +16,7 @@
 8. Use if __name__ == "__main__" common practice for calling main() function. 
 9. Can delete anything with "foo: []" in options since that is the default. 
 
+##### Other Notes
+1. Add extra newline after main() function. 
 
 
