@@ -1,13 +1,12 @@
-### Contributing Code (Features or Bugfixes) for Rebase 
-1. http://docs.ansible.com/ansible/community.html#contributing-code-features-or-bugfixes
-2. Join ansible-devel
-3. Run unittest (make test)
-4. More extensive tests, test/integration https://github.com/ansible/ansible/blob/devel/test/README.md. 
-5. Use git pull --rebase
-6. Use topic branches
-7. Check Module Development Documentation, http://docs.ansible.com/ansible/dev_guide/developing_modules.html. 
-8. 4-space indents, and Pep8-ish style
-9. Use ./hacking/env-setup to setup environment, http://docs.ansible.com/ansible/dev_guide/developing_modules.html. 
+### Start Here: Contributing Code (Features or Bugfixes) for Rebase, http://docs.ansible.com/ansible/community.html#contributing-code-features-or-bugfixes
+1. Join ansible-devel email list and freenode IRC #ansible-devel
+2. Run unittest (make test)
+3. More extensive tests, test/integration https://github.com/ansible/ansible/blob/devel/test/README.md. 
+4. Use git pull --rebase
+5. Use topic branches
+6. Check Module Development Documentation, http://docs.ansible.com/ansible/dev_guide/developing_modules.html. 
+7. 4-space indents, and Pep8-ish style
+8. Use ./hacking/env-setup to setup environment, http://docs.ansible.com/ansible/dev_guide/developing_modules.html. 
 
 ### Developer Module https://public.etherpad-mozilla.org/p/ansible-testing-working-group
 1. Line 121 onward for new developing_modules.html would look like [11/24/2016].
