@@ -1,3 +1,14 @@
+### Contributing Code (Features or Bugfixes) for Rebase 
+1. http://docs.ansible.com/ansible/community.html#contributing-code-features-or-bugfixes
+2. Join ansible-devel
+3. Run unittest (make test)
+4. More extensive tests, test/integration https://github.com/ansible/ansible/blob/devel/test/README.md. 
+5. Use git pull --rebase
+6. Use topic branches
+7. Check Module Development Documentation, http://docs.ansible.com/ansible/dev_guide/developing_modules.html. 
+8. 4-space indents, and Pep8-ish style
+9. Use ./hacking/env-setup to setup environment, http://docs.ansible.com/ansible/dev_guide/developing_modules.html. 
+
 ### Developer Module https://public.etherpad-mozilla.org/p/ansible-testing-working-group
 1. Line 121 onward for new developing_modules.html would look like [11/24/2016].
 2. Line 281 for general code style, can add commends or ask questions in there [11/24/2016].
@@ -18,8 +29,6 @@ Example: git checkout devel ; git checkout -b a10_server_axapi3 ; $EDITOR networ
 7. Only import modules that are used
 8. Use if __name__ == "__main__" common practice for calling main() function. 
 9. Can delete anything with "foo: []" in options since that is the default. 
-
-##### Other Notes
-1. Add extra newline after main() function. 
+10. Add extra newline after main() function, multiple new lines, however, will make Shippable puke. 
 
 
